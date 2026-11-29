@@ -336,6 +336,7 @@ MCP is an open standard developed by Anthropic (Nov 2024, donated to Linux Found
 | **Context7** | MCP server providing version-specific documentation to reduce code hallucination. | [GitHub](https://github.com/upstash/context7) |
 | **GitMCP** | Creates remote MCP servers for any GitHub repo by changing the domain. | [Website](https://gitmcp.io/) |
 | **MCP Inspector** | Visual testing tool for MCP server development. | [GitHub](https://github.com/modelcontextprotocol/inspector) |
+| **Destiny MCP** | Zero-dependency MIT Python MCP server (22 tools) for Apple Silicon UMA sizing, SBOM auditing, and citation checksums. | [GitHub](https://github.com/karany97/destiny) |
 
 ### Vibe Coding and AI Coding Assistants
 
