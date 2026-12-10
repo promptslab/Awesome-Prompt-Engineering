@@ -655,6 +655,7 @@ These models established key concepts but are largely superseded for practical u
 | **Openai Detector** | AI classifier for indicating AI-written text (OpenAI Detector Python wrapper)  | [[GitHub]](https://github.com/promptslab/openai-detector) |
 | **Sapling AI Detector** | Free browser-based detector (up to 2,000 chars). 97% accuracy in some studies. | [Website](https://sapling.ai/) |
 | **QuillBot AI Detector** | Free, no sign-up required. | [Website](https://quillbot.com/ai-content-detector) |
+| **Solvely AI Detector** | Free multi-engine detector with sentence-level highlights and a built-in humanizer. Unlimited checks, no sign-up. | [Website](https://solvely.ai/ai-detector) |
 | **Writer AI Content Detector** | Free tool with color-coded results. | [Website](https://writer.com/ai-content-detector/) |
 | **ZeroGPT** | Popular free detector evaluated in multiple academic studies. | [Website](https://www.zerogpt.com/) |
 
