@@ -776,6 +776,7 @@ These models established key concepts but are largely superseded for practical u
 - [DALLE Prompt Book](https://dallery.gallery/the-dalle-2-prompt-book) — Visual guide for text-to-image prompting.
 - [Best 100+ Stable Diffusion Prompts](https://mpost.io/best-100-stable-diffusion-prompts-the-most-beautiful-ai-text-to-image-prompts) — Community-curated image generation prompts.
 - [Vibe Engineering (Manning)](https://www.manning.com/books/vibe-engineering) — Book by Tomasz Lelek & Artur Skowronski on building software through natural language prompts.
+- [Instructxiv](https://instructxiv.com/) — Catalogue of rule cards drawn from published prompting and agent guides (Anthropic, OpenAI, Google, DAIR.AI) and "Ten Simple Rules" papers. Each card can be copied as a system prompt or a SKILL.md. The first rule of every card is public; the rest requires a free account and one contributed card.
 
 ---
 
