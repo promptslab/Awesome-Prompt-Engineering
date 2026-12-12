@@ -776,6 +776,7 @@ These models established key concepts but are largely superseded for practical u
 - [DALLE Prompt Book](https://dallery.gallery/the-dalle-2-prompt-book) — Visual guide for text-to-image prompting.
 - [Best 100+ Stable Diffusion Prompts](https://mpost.io/best-100-stable-diffusion-prompts-the-most-beautiful-ai-text-to-image-prompts) — Community-curated image generation prompts.
 - [Vibe Engineering (Manning)](https://www.manning.com/books/vibe-engineering) — Book by Tomasz Lelek & Artur Skowronski on building software through natural language prompts.
+- [vflow.live AI Video Prompt Techniques & Corpus](https://vflow.live/technique/) — Free, searchable corpus of 14,000+ verbatim AI video prompts (MiniMax H3, Seedance 2.5, Veo 3, Kling, Sora 2) with 56 ranked camera/lighting/pacing techniques and prompt fix guides.
 
 ---
 
