@@ -257,6 +257,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **PromptInject** | Framework for quantitative analysis of LLM robustness to adversarial prompt attacks. | [GitHub](https://github.com/agencyenterprise/PromptInject) |
 | **LynxPrompt** | Self-hostable platform for managing AI IDE config files (.cursorrules, CLAUDE.md, copilot-instructions.md). Web UI, REST API, CLI, and federated blueprint marketplace for 30+ AI coding assistants. | [GitHub](https://github.com/GeiserX/LynxPrompt) |
 | **flompt** | Visual AI prompt builder that decomposes prompts into 12 semantic blocks (role, context, constraints, examples, etc.) and compiles them into optimized XML. Browser extension for ChatGPT/Claude/Gemini, and MCP server for Claude Code agents. Free, open-source. | [Website](https://flompt.dev) |
+- [PromptDiff OSS](https://github.com/233333hi/promptdiff-oss) - Pure-stdlib offline CI regression diff engine for system prompts and JSON tool schemas (guardrail removal checks, breaking schema diffs, 8-model spend delta).
 
 ### LLM Evaluation Tools
 
@@ -272,6 +273,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **InspectAI** | Purpose-built for evaluating agents against benchmarks (UK AISI). | [GitHub](https://github.com/UKGovernmentBEIS/inspect_ai) |
 | **Opik** | Evaluate, test, and ship LLM applications across dev and production lifecycles. | [GitHub](https://github.com/comet-ml/opik) |
 | **EvalView** | CLI tool for testing multi-step AI agents with YAML test cases, regression detection, and production monitoring. |[GitHub](https://github.com/hidai25/eval-view) |
+- [EvalBench OSS](https://github.com/233333hi/evalbench-oss) - Zero-dependency deterministic offline CI regression harness for LLM prompts and structured tool outputs (exact-match, regex, and JSON-schema assertions).
 
 ### Agent Frameworks
 
@@ -321,6 +323,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **GPTFuzz** | Automated jailbreak template generation achieving >90% success rates. | [GitHub](https://github.com/sherdencooper/GPTFuzz) |
 | **Rebuff** | Open-source tool for detection and prevention of prompt injection. | [GitHub](https://github.com/protectai/rebuff) |
 | **AgentSeal** | "Open-source scanner that runs 150 attack probes to test AI agents for prompt injection and extraction vulnerabilities." | [GitHub](https://github.com/agentseal/agentseal) |
+- [AgentShield MCP](https://github.com/233333hi/agentshield-mcp) - Pure-stdlib local MCP server and CLI for prompt-injection scanning, tool-poisoning detection, and reversible PII redaction.
 
 ### MCP (Model Context Protocol)
 
@@ -336,6 +339,7 @@ MCP is an open standard developed by Anthropic (Nov 2024, donated to Linux Found
 | **Context7** | MCP server providing version-specific documentation to reduce code hallucination. | [GitHub](https://github.com/upstash/context7) |
 | **GitMCP** | Creates remote MCP servers for any GitHub repo by changing the domain. | [Website](https://gitmcp.io/) |
 | **MCP Inspector** | Visual testing tool for MCP server development. | [GitHub](https://github.com/modelcontextprotocol/inspector) |
+- [MCPBench OSS](https://github.com/233333hi/mcpbench-oss) - Offline zero-dependency stdio MCP server compliance, JSON-Schema hygiene, boundary fuzzing, and p50/p95/p99 latency benchmarker.
 
 ### Vibe Coding and AI Coding Assistants
 
