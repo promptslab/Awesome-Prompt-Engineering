@@ -1,4 +1,4 @@
-<h2 align="center">Awesome Prompt Engineering 🧙‍♂️</h2>
+﻿<h2 align="center">Awesome Prompt Engineering 🧙‍♂️</h2>
 
 <p align="center">
   <img width="650" src="https://raw.githubusercontent.com/promptslab/Awesome-Prompt-Engineering/main/_source/prompt.png">
@@ -445,6 +445,8 @@ Frameworks and research projects for building autonomous coding agents.
 | **Think Better** | Open-source CLI that permanently injects 10 structured decision frameworks (MECE, Issue Trees, Pre-Mortems) and 12 cognitive bias detectors into AI assistant prompts. Go, MIT. | [GitHub](https://github.com/HoangTheQuyen/think-better) |
 
 ---
+
+- [AI Creative Prompt Pack](https://github.com/DARKblydr/prompt-pack-template) - JSON-schema template for TikTok/Reels ad prompt packs: hooks, scripts, RU+EN prompts, quality scoring.
 
 ## APIs
 💻
