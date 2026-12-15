@@ -950,6 +950,7 @@ These models established key concepts but are largely superseded for practical u
 - [dspy.ai/GEPA](https://dspy.ai/api/optimizers/GEPA/overview/) — DSPy integration of GEPA reflective prompt optimizer for compound AI systems.
 - [OpenAI Cookbook: Self-Evolving Agents](https://developers.openai.com/cookbook/examples/partners/self_evolving_agents/autonomous_agent_retraining) — Cookbook for autonomous agent retraining using GEPA-style reflective evolution.
 - [WecoAI/awesome-autoresearch](https://github.com/WecoAI/awesome-autoresearch) — Curated list of AutoResearch use cases with verifiable traces and progress charts, organized by domain (LLM training, GPU kernels, voice agents, trading, etc.).
+- [Teleion Org Brain](https://app.teleionlabs.com/mcp/v1) - Revision-locked Org Brain MCP server (OAuth 2.1 + PKCE, 3.9 KB schema, `-96.6%` prompt tokens, automatic `HOLD_PENDING_DRAFT` safety gate) with MIT multi-host plugin ([repo](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin)).
 
 <!-- AUTORESEARCH-END -->
 
