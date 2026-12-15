@@ -273,6 +273,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **Opik** | Evaluate, test, and ship LLM applications across dev and production lifecycles. | [GitHub](https://github.com/comet-ml/opik) |
 | **EvalView** | CLI tool for testing multi-step AI agents with YAML test cases, regression detection, and production monitoring. |[GitHub](https://github.com/hidai25/eval-view) |
 
+| **ShardEval** | Shards your eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate. | [GitHub](https://github.com/aniketatgithub/shardeval) |
 ### Agent Frameworks
 
 | Name | Description | Link |
