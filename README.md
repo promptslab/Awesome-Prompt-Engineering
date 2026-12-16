@@ -305,6 +305,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **DSPy** | Multiple optimizers (MIPROv2, BootstrapFewShot, COPRO) for automatic prompt tuning. ~22K+ ⭐ | [GitHub](https://github.com/stanfordnlp/dspy) |
 | **TextGrad** | Automatic differentiation via text (Stanford). ~2K+ ⭐ | [GitHub](https://github.com/zou-group/textgrad) |
 | **OPRO** | Google DeepMind's optimization by prompting. | [GitHub](https://github.com/google-deepmind/opro) |
+| **Improviser** | Browser-only prompt writer for beginners: type a messy request, get a structured prompt with format, rules, and a self-check. No LLM call, no sign-up, MIT. | [GitHub](https://github.com/tahamaknoo/improviser) / [Live](https://tahamaknoo.github.io/improviser/) |
 
 ### Red Teaming and Prompt Security
 
