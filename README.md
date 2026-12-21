@@ -443,6 +443,7 @@ Frameworks and research projects for building autonomous coding agents.
 | **Price Per Token** | Compare LLM API pricing across 200+ models. | [Website](https://pricepertoken.com/) |
 | **OpenPaw** | CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant by generating system prompts (CLAUDE.md + SOUL.md) with personality, memory, and 38 skill routers. | [GitHub](https://github.com/daxaur/openpaw) |
 | **Think Better** | Open-source CLI that permanently injects 10 structured decision frameworks (MECE, Issue Trees, Pre-Mortems) and 12 cognitive bias detectors into AI assistant prompts. Go, MIT. | [GitHub](https://github.com/HoangTheQuyen/think-better) |
+| **2027 AI Prompt OS Starter** | Free one-page 2027 Weekly OS for Notion plus 5 copy-paste workplace AI prompts (weekly planning, meeting notes to decisions, executive briefs, spreadsheet analysis); MIT-licensed Markdown prompt library and template. | [GitHub](https://github.com/aniag8043-debug/2027-ai-prompt-os-starter?utm_source=awesome_prompt_engineering&utm_medium=organic) |
 
 ---
 
