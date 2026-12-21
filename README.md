@@ -305,6 +305,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **DSPy** | Multiple optimizers (MIPROv2, BootstrapFewShot, COPRO) for automatic prompt tuning. ~22K+ ⭐ | [GitHub](https://github.com/stanfordnlp/dspy) |
 | **TextGrad** | Automatic differentiation via text (Stanford). ~2K+ ⭐ | [GitHub](https://github.com/zou-group/textgrad) |
 | **OPRO** | Google DeepMind's optimization by prompting. | [GitHub](https://github.com/google-deepmind/opro) |
+| **Claude Limit Saver** | Zero-dependency local Rust CLI that compresses prompts and context (44% fewer tokens in safe mode on the demo), dedupes logs, compacts JSON, summarizes long chats, and tracks a token budget; no account, API key, or network. MIT; `cargo install claude-limit-saver`. | [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) |
 
 ### Red Teaming and Prompt Security
 
