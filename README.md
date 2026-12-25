@@ -305,6 +305,8 @@ These papers established the core concepts that modern prompt engineering builds
 | **DSPy** | Multiple optimizers (MIPROv2, BootstrapFewShot, COPRO) for automatic prompt tuning. ~22K+ ⭐ | [GitHub](https://github.com/stanfordnlp/dspy) |
 | **TextGrad** | Automatic differentiation via text (Stanford). ~2K+ ⭐ | [GitHub](https://github.com/zou-group/textgrad) |
 | **OPRO** | Google DeepMind's optimization by prompting. | [GitHub](https://github.com/google-deepmind/opro) |
+| **Bolt** | Windows hotkey that rewrites a rough prompt into a structured one without adding requirements; lists every change and replaces secrets with placeholders. Open source (MIT). | [GitHub](https://github.com/anascherif/bolt) |
+
 
 ### Red Teaming and Prompt Security
 
