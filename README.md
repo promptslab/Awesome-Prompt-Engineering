@@ -556,6 +556,7 @@ Available on 25+ cloud partners, Hugging Face, and inference APIs. [Llama](https
 | **CodeAlpaca-20k** | 20,000 programming instruction-output pairs. | [HuggingFace](https://huggingface.co/datasets/sahil2801/CodeAlpaca-20k) |
 | **ProPEX-RAG** | Dataset for prompt optimization in RAG workflows. | HuggingFace |
 | **NanoBanana Trending Prompts** | 1,000+ curated AI image prompts from X/Twitter, ranked by engagement. | [GitHub](https://github.com/jau123/nanobanana-trending-prompts) |
+| **AIGC Ultra Prompt** | Image-to-video examples grouped by starting image and original prompt. Each output includes its model, source row and checksums for cross-model comparisons. | [Dataset](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts/viewer/gallery/train) · [Examples](https://prompts.aigcultra.com/videos) |
 
 ### Red Teaming and Adversarial Datasets
 
