@@ -443,7 +443,7 @@ Frameworks and research projects for building autonomous coding agents.
 | **Price Per Token** | Compare LLM API pricing across 200+ models. | [Website](https://pricepertoken.com/) |
 | **OpenPaw** | CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant by generating system prompts (CLAUDE.md + SOUL.md) with personality, memory, and 38 skill routers. | [GitHub](https://github.com/daxaur/openpaw) |
 | **Think Better** | Open-source CLI that permanently injects 10 structured decision frameworks (MECE, Issue Trees, Pre-Mortems) and 12 cognitive bias detectors into AI assistant prompts. Go, MIT. | [GitHub](https://github.com/HoangTheQuyen/think-better) |
-| **Promptsbook** | Free, login-free static AI prompt library (4,040 curated prompts with live placeholder customization), 16 guides, 20 browser-side prompt & SEO tools (0-100 grader, builder, diff, prompt compressor, token estimator, llms.txt & robots.txt generators), and a 2026 structural prompt benchmark (n=4,040). Zero npm dependencies. | [GitHub](https://github.com/lutakrsh-a11y/aipromptbook) |
+| **Promptsbook** | Free, login-free static AI prompt library (4,040 curated prompts with live placeholder customization), 20 guides, 20 browser-side prompt & SEO tools (0-100 grader, builder, diff, prompt compressor, token estimator, llms.txt & robots.txt generators), and a 2026 structural prompt benchmark (n=4,040). Zero npm dependencies. | [GitHub](https://github.com/lutakrsh-a11y/aipromptbook) |
 
 ---
 
