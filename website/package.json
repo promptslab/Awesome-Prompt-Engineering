@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "fuse.js": "^7.1.0",
-    "next": "15.5.12",
+    "next": "15.5.31",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "resend": "^6.9.2"
