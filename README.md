@@ -263,6 +263,7 @@ These papers established the core concepts that modern prompt engineering builds
 | Name | Description | Link |
 |:-----|:-----------|:----:|
 | **DeepEval** | Open-source evaluation framework covering RAG, agents, and conversations with CI/CD integration. ~7K+ ⭐ | [GitHub](https://github.com/confident-ai/deepeval) |
+| **NeoMundi Agentic Metrology** | Compare step-level observations from n8n missions using a common mission identifier. | [GitHub](https://github.com/neomundi-io/n8n-nodes-neomundi) |
 | **Ragas** | RAG evaluation with knowledge-graph-based test set generation and 30+ metrics. ~8K+ ⭐ | [GitHub](https://github.com/explodinggradients/ragas) |
 | **LangSmith** | LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications. | [Website](https://smith.langchain.com/) |
 | **Langfuse** | Open-source LLM observability with tracing, prompt management, and human annotation. ~7K+ ⭐ | [GitHub](https://github.com/langfuse/langfuse) |
