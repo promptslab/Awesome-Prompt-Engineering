@@ -112,6 +112,7 @@ New to prompt engineering? Follow this path:
 - [Large Language Models Are Human-Level Prompt Engineers](https://arxiv.org/abs/2211.01910) [2022] — Automatic prompt generation via APE.
 - [Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning](https://arxiv.org/abs/2302.03668) [2023]
 - [SPO: Self-Supervised Prompt Optimization](https://arxiv.org/abs/2502.06855) [2025] — Competitive performance at 1–6% of the cost of prior methods.
+- [PersonaEvolve: Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations](https://arxiv.org/abs/2509.16457) [2025, EMNLP 2025] — LLM-based optimizer that iteratively rewrites agent persona prompts so a simulated crowd's behavior matches expert expectations; 34% improvement over explicit instruction baselines.
 
 ### Prompt Compression
 
