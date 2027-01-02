@@ -236,7 +236,6 @@ These papers established the core concepts that modern prompt engineering builds
 
 ### Prompt Management and Testing
 - [perplexity-prompts](https://github.com/simwai/perplexity-prompts) - A prompt system for AI coding agents whose style rules ship with mechanical enforcement gates, verbatim brief rules and a pre-delivery audit checklist.
-- 
 
 | Name | Description | Link |
 |:-----|:-----------|:----:|
